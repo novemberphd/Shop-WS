@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <style>
+      body table {
+        margin-left: 90%;
+      }
+      h3 {
+        margin-left: 10%;
+      }
+      div-1 {
+        margin-left: 1%;
+      }
+      p {
+        margin-left: 10%;
+      }
+    </style>
+    <link rel="stylesheet" href="css/style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop WS</title>
+  </head>
+  <body>
+    <header>
+      <main class="container checkout-page">
+        <h1>Офорлмление заказа</h1>
+        <div class="checkout-grid">
+          <section class="checkout-form">
+            <h2>Данные покупателя</h2>
+            <form action="#" method="post">
+              <label>Фио</label>
+              <input type="text" name="name" required />
+              <label>Телефон</label>
+              <input type="tel" name="phone" required />
+              <label>Адрес доставки</label>
+              <input type="text" name="address" required />
+              <h3>Оплата картой</h3>
+              <label>Номер карты</label>
+              <input
+                type="text"
+                name="cardnumber"
+                placeholder="0000 0000 0000 0000"
+                required
+              />
+              <label>Срок Действие</label>
+              <input type="text" name="exp" placeholder="MM/YY" required />
+              <label>CVV</label>
+              <input type="text" name="cvv" placeholder="123" required />
+              <button class="btn" type="submit">Оплатить и подтвердить</button>
+            </form>
+          </section>
+          <aside class="order-summary">
+            <h2>Ваш заказ</h2>
+            <div class="summary-item">
+              <span>Xiaomi 17 pro max</span>
+              <strong>$ 800</strong>
+            </div>
+            <div class="summary-total">
+              <span>Итого :</span>
+              <strong>$ 800</strong>
+            </div>
+            <p class="secure-note">
+              Платеж защищен и ингретируйте платежный для реальной оброботки
+              карт.
+            </p>
+          </aside>
+        </div>
+      </main>
+      <footer class="site-footer-inner">
+        <p>@ Shop World Skill - все права защищены.</p>
+      </footer>
+    </header>
+  </body>
+</html>
